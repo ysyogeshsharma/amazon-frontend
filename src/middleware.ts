@@ -1,0 +1,21 @@
+import { NextResponse } from 'next/server';
+// import { NextRequest, NextResponse } from 'next/server';
+
+export function middleware() {
+// export function middleware(req: NextRequest) {
+  // const token = req.cookies.get('token')?.value;
+
+  // const allowedPaths = ["*"];
+  // onst allowedPaths = ['/adminlogin', '/sellersignin', '/sellersignup'];
+  // if (!token && !allowedPaths.includes(req.nextUrl.pathname)) {
+  //   return NextResponse.redirect(new URL('/', req.url));
+  // }
+
+  return NextResponse.next();
+}
+
+export const config = {
+  matcher: [
+    '/((?!_next/static|_next/image|favicon1.ico|adminlogin|signup|api).*)',
+  ],
+};
